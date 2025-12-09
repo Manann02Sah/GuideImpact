@@ -54,7 +54,7 @@ export function CharacterCard({ character }: CharacterCardProps) {
           <div className="absolute inset-0 bg-gradient-to-br from-violet-500/20 via-purple-500/20 to-indigo-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
           {/* Rarity Stars */}
-          <motion.div
+          {/* <motion.div
             className="absolute top-3 right-3 flex gap-0.5"
             whileHover={{ scale: 1.1, rotate: 5 }}
             transition={{ duration: 0.3 }}
@@ -65,7 +65,7 @@ export function CharacterCard({ character }: CharacterCardProps) {
                 className="w-4 h-4 fill-amber-400 text-amber-400 drop-shadow-xl"
               />
             ))}
-          </motion.div>
+          </motion.div> */}
 
           {/* Element Badge */}
           <div className="absolute top-3 left-3 transform group-hover:scale-110 transition-transform">
