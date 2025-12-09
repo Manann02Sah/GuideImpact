@@ -25,7 +25,7 @@ const elementColors: Record<string, string> = {
 export function CharacterCard({ character }: CharacterCardProps) {
   return (
     <Link href={`/genshin/characters/${character.slug}`} className="w-full max-w-[220px]">
-      <motion.div
+      {/* <motion.div
         whileHover={{ scale: 1.05, y: -5 }}
         whileTap={{ scale: 0.98 }}
         transition={{ duration: 0.2 }}
@@ -39,7 +39,7 @@ export function CharacterCard({ character }: CharacterCardProps) {
               transition={{ duration: 0.5 }}
             >
               <Image
-                src={character.image}
+                src={character.image} */}
                 alt={character.name}
                 fill
                 className="object-contain object-center"
