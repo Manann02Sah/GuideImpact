@@ -1,4 +1,5 @@
 import type React from "react"
+import BackToTopButton from "@/components/BackToTopButton";
 import type { Metadata } from "next"
 import { Inter } from "next/font/google"
 import "./globals.css"
@@ -42,6 +43,7 @@ export default function RootLayout({
             <main className="flex-1">{children}</main>
             <Footer />
           </div>
+          <BackToTopButton />
           <Toaster />
         </ThemeProvider>
       </body>
